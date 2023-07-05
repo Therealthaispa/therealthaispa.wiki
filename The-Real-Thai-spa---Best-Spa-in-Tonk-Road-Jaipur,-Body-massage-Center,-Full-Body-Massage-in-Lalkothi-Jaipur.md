@@ -1,0 +1,3 @@
+The Real Thai Spa is one the best spa in Tonk road Jaipur. We are giving different types of spa . We have wide range of body massage in Tonk Road Jaipur like Aroma body massage, Swedish body massage, Deep tissue body massage, couple Massage. The Real Thai Spa is best Body massage centre in Tonk Road Jaipur. we are committed to give best spa and body massage in Jaipur. Our Massage parlour in Jaipur provides only professional body massage services. We have highly experienced massage therapist in our spa center in Lalkothi Jaipur.
+
+Visit Us :- https://goo.gl/maps/CyNxRQmWTj5HNnjSA
